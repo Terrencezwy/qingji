@@ -1,0 +1,15 @@
+{
+  "name": "轻记 · 我的本地账本",
+  "short_name": "轻记",
+  "description": "本地优先的中文个人账本，离线记录每一笔生活。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#254fdf",
+  "icons": [
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

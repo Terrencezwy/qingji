@@ -1,0 +1,11 @@
+.DS_Store
+.certs/
+backups/
+test-results/
+node_modules/
+*.csv
+*.json
+*.key
+*.crt
+*.pem
+.env*

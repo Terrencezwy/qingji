@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#254fdf">
+  <meta name="description" content="轻记，本地优先的个人账本。离线记账、账户管理、月度预算与备份。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="轻记">
+  <title>轻记 · 我的本地账本</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar"><a class="brand" href="#overview"><span class="brand-mark">记</span><span>轻记<small>我的本地账本</small></span></a><nav><a class="nav-item active" href="#overview">总览</a><a class="nav-item" href="#transactions">收支明细</a><a class="nav-item" href="#accounts">我的账户</a><a class="nav-item" href="#budgets">月度预算</a></nav><p class="sidebar-note">账本，留在自己手里。<br><small>本地保存 · 离线可用</small></p></aside>
+    <main><header class="topbar"><div><p class="eyebrow">一笔一笔，心中有数</p><h1>账本总览</h1></div><button class="primary" disabled>＋ 记一笔</button></header><section class="balance-card"><div><p>本月结余</p><h2>¥0<span>.00</span></h2><p>正在打开你的本地账本…</p></div><div class="balance-detail"><div>收入<strong>¥0.00</strong></div><div>支出<strong>¥0.00</strong></div></div></section><section class="panel empty"><h2>从第一笔开始</h2><p>记下日常收支，让每一笔钱都有迹可循。</p></section></main>
+  </div>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>轻记需要启用 JavaScript 才能在设备上保存账本。</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
